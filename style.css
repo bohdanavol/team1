@@ -226,3 +226,60 @@ hr {
     margin: 60px auto;
     width: 80%;
 }
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.media figure {
+    text-align: center;
+    margin: 0 0 20px 0;
+}
+
+.media img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 128, 255, 0.2);
+}
+
+.media figcaption {
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+}
+
+h2 {
+    color: #007acc;
+    border-bottom: 2px solid #00bfff;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    background: #e6f7ff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 128, 255, 0.1);
+}
+
+ol {
+    margin-left: 20px;
+    background: #f4fbff;
+    padding: 15px;
+    border-left: 5px solid #00bfff;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 128, 255, 0.08);
+}
+
+#notes {
+    background-color: #e0f3ff;
+    padding: 20px;
+    margin-top: 30px;
+    border-left: 6px solid #1e90ff;
+    border-radius: 6px;
+}
